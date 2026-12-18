@@ -3,6 +3,7 @@ import { Link, useNavigate } from 'react-router-dom'
 import { FileText, Lock, Mail, Loader2, ArrowRight } from 'lucide-react'
 import useAuthStore from '../store/authStore'
 import useToastStore from '../store/toastStore'
+import Footer from '../components/Footer.jsx'
 
 export default function LoginPage() {
   const [email, setEmail] = useState('')
@@ -32,7 +33,7 @@ export default function LoginPage() {
   }
 
   return (
-    <div className="min-h-screen bg-surface-900 flex items-center justify-center p-6 bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-indigo-500/10 via-transparent to-transparent">
+    <div className="min-h-screen bg-surface-900 flex flex-col items-center justify-center p-6 bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-indigo-500/10 via-transparent to-transparent">
       <div className="w-full max-w-md">
         {/* Logo */}
         <div className="flex flex-col items-center mb-10 fade-up">
@@ -108,6 +109,7 @@ export default function LoginPage() {
           Secure Multi-Tenant Local Environment
         </p>
       </div>
+      <Footer />
     </div>
   )
 }

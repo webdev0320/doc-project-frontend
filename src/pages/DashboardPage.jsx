@@ -1,6 +1,7 @@
 import { useState, useRef, useEffect } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { uploadBlob, fetchBlobs, fetchInboundFiles, deleteBlob, fetchBlob } from '../api/client'
+import Footer from '../components/Footer.jsx'
 import {
   CloudUpload, FileText, Loader2, CheckCircle2,
   AlertCircle, Search, Calendar, Filter, ArrowRight, Settings,
@@ -227,7 +228,7 @@ export default function DashboardPage() {
 
 
   return (
-    <div className="min-h-screen bg-main text-main">
+    <div className="min-h-screen bg-main text-main flex flex-col">
       {/* Search Header */}
       <header className="sticky top-0 z-10 glass border-b border-main px-4 md:px-8 py-4 flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div className="flex items-center gap-6">
@@ -669,6 +670,7 @@ export default function DashboardPage() {
 
         </section>
       </main>
+      <Footer />
     </div>
   )
 }
